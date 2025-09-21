@@ -327,19 +327,3 @@ st.markdown("""
     </div>
     """, unsafe_allow_html=True)
 
-# Create a new file: .gitignore
-.env
-*.env
-__pycache__/
-*.py[cod]
-*$py.class
-.Python
-build/
-dist/
-*.egg-info/
-venv/
-env/
-.vscode/
-.streamlit/secrets.toml
-.DS_Store
-Thumbs.db
